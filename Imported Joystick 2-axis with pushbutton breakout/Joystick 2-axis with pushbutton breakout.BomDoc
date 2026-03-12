@@ -1,0 +1,26 @@
+|RECORD=BOM|VERSION=6|FILENAME=C:\Users\Public\Documents\Altium\PCB_Project\Imported Joystick 2-axis with pushbutton breakout\Joystick 2-axis with pushbutton breakout.BomDoc|KIND=ALTIUM_DESIGNER_LIVEBOM|DATE=01.03.2026|TIME=01:44:09|CURRENCY=USD|PRODUCTIONQUANTITY=1|PERUNITTARGETPRICE=0|PERUNITACTUALPRICE=0
+|RECORD=GeneralOptions|OPENEXPORTED=False|ADDTOPROJECT=False|FORCEFIT=False|NOTFITTED=False|TEMPLATEFILENAME=|BATCHMODE=0|SUPPLIERPRODQTY=0|SUPPLIERAUTOQTY=False|SUPPLIERUSECACHEDPRICING=False|SUPPLIERCURRENCY=|SOLUTIONSPERITEM=1|SUPPLIERSPERSOLUTION=1|DISPLAYTOTALROW=False|DISPLAYSUBTOTALSFORGROUPS=False|INCLUDEPCBPARAMETERS=False|INCLUDEDBPARAMETERS=False|INCLUDEVAULTPARAMETERS=False|INCLUDECLOUDPARAMETERS=False|INCLUDEDOCUMENTPARAMETERS=False|FILTEROUTRISKYSOLUTIONS=True|DESIGNATORGROUPING=No
+|RECORD=SortOrderOptions|SORTORDER=
+|RECORD=GroupOrderOptions|GROUPORDER=
+|RECORD=VisibleOrderOptions|VISIBLEORDER=Line #=53!Comment=122!Description=78!Designator=98!Quantity=66!Manufacturer 1=99!Manufacturer Part Number 1=166!Manufacturer Lifecycle 1=142!Supplier 1=72!Supplier Part Number 1=138!Supplier Unit Price 1=122!Supplier Subtotal 1=116
+|RECORD=VisibleOrderOptions2|BASEVIEW=Line #=53!Comment=122!Description=78!Designator=98!Quantity=66!Manufacturer 1=99!Manufacturer Part Number 1=166!Manufacturer Lifecycle 1=142!Supplier 1=72!Supplier Part Number 1=138!Supplier Unit Price 1=122!Supplier Subtotal 1=116|FLATVIEW=Line #=-1!Comment=-1!Description=-1!Designator=-1!Manufacturer 1=99!Manufacturer Part Number 1=166!Manufacturer Lifecycle 1=142!Supplier 1=72!Supplier Part Number 1=138!Supplier Unit Price 1=122!Supplier Subtotal 1=116|CONSOLIDATEDVIEW=Line #=-1!Comment=-1!Description=-1!Designator=-1!Quantity=-1!Manufacturer 1=99!Manufacturer Part Number 1=166!Manufacturer Lifecycle 1=142!Supplier 1=72!Supplier Part Number 1=138!Supplier Unit Price 1=122!Supplier Subtotal 1=116
+|RECORD=CustomColumns|CUSTOMCOLUMNS=
+|RECORD=ColumnsAliases|COLUMNSALIASES=Comment=Name
+|RECORD=FilterOptions|FILTER=
+|RECORD=CheckGroupCompParamsOptions|CHECKGROUPCOMPPARAMS=Comment=0,Description=0,Value=0,Footprint=1
+|RECORD=ManufacturerLinkOptions|MANUFACTURERLINKPARAMETERS=
+|RECORD=FavoriteSuppliers|PARTSOURCES=|SUPPLIERS=|USESUPPLIERORDER=False
+|RECORD=CheckOptions|CHECKLEVELS=
+|RECORD=ExternalCheckOptions|CHECKLEVELS=
+|RECORD=LineNumberingOptions|STARTVALUE=|INCREMENT=
+|RECORD=Catalog|DBLINKFILEPATH=
+|RECORD=CatalogItem|ITEMTYPE=Automatic-NonVault|UNIQUEID=e-radionica\FIDUCIAL|DESIGNITEMID=FIDUCIAL|ITEMSOURCE=e-radionica|STATUS=Unknown|DESCRIPTION=|USERCOMMENTS=FIDUCIAL|NOTE=|LINENUMBER=|SELECTEDPARAMETERSHASH=,FIDUCIAL|COMPONENTPARAMETERS=Comment=FIDUCIAL,"Component Kind=Standard",Description=,"Footprint=e-radionica.com footprinti:FIDUCIAL_23","Ibis Model=","Library Name=e-radionica.com schematics","Library Reference=FIDUCIAL",PCB3D=,"Pin Info=","Signal Integrity=",Simulation=,Value=FIDUCIAL|CUSTOMPARAMETERS=
+|RECORD=PartChoiceGroups|GROUPBYFIELDCOUNT=0
+|RECORD=CatalogItem|ITEMTYPE=Automatic-NonVault|UNIQUEID=e-radionica\HOLE_3.2mm|DESIGNITEMID=HOLE_3.2mm|ITEMSOURCE=e-radionica|STATUS=Unknown|DESCRIPTION=|USERCOMMENTS=HOLE_3.2mm|NOTE=|LINENUMBER=|SELECTEDPARAMETERSHASH=,HOLE_3.2mm|COMPONENTPARAMETERS=Comment=HOLE_3.2mm,"Component Kind=Standard",Description=,"Footprint=e-radionica.com footprinti:HOLE_3.2mm","Ibis Model=","Library Name=e-radionica.com schematics","Library Reference=HOLE_3.2mm",PCB3D=,"Pin Info=","Signal Integrity=",Simulation=,Value=HOLE_3.2mm|CUSTOMPARAMETERS=
+|RECORD=PartChoiceGroups|GROUPBYFIELDCOUNT=0
+|RECORD=CatalogItem|ITEMTYPE=Automatic-NonVault|UNIQUEID=e-radionica\Joystick GGL002|DESIGNITEMID=Joystick GGL002|ITEMSOURCE=e-radionica|STATUS=Unknown|DESCRIPTION=|USERCOMMENTS=Joystick GGL002|NOTE=|LINENUMBER=|SELECTEDPARAMETERSHASH=,"Joystick GGL002"|COMPONENTPARAMETERS="Comment=Joystick GGL002","Component Kind=Standard",Description=,"Footprint=e-radionica.com footprinti:Joystick GGL002","Ibis Model=","Library Name=e-radionica.com schematics","Library Reference=Joystick GGL002",PCB3D=,"Pin Info=","Signal Integrity=",Simulation=,"Value=Joystick GGL002"|CUSTOMPARAMETERS=
+|RECORD=PartChoiceGroups|GROUPBYFIELDCOUNT=0
+|RECORD=CatalogItem|ITEMTYPE=Automatic-NonVault|UNIQUEID=e-radionica\HEADER_MALE_5X1|DESIGNITEMID=HEADER_MALE_5X1|ITEMSOURCE=e-radionica|STATUS=Unknown|DESCRIPTION=|USERCOMMENTS=HEADER_MALE_5X1|NOTE=|LINENUMBER=|SELECTEDPARAMETERSHASH=,HEADER_MALE_5X1|COMPONENTPARAMETERS=Comment=HEADER_MALE_5X1,"Component Kind=Standard",Description=,"Footprint=e-radionica.com footprinti:HEADER_MALE_5X1","Ibis Model=","Library Name=e-radionica.com schematics","Library Reference=HEADER_MALE_5X1",PCB3D=,"Pin Info=","Signal Integrity=",Simulation=,Value=HEADER_MALE_5X1|CUSTOMPARAMETERS=
+|RECORD=PartChoiceGroups|GROUPBYFIELDCOUNT=0
+|RECORD=CatalogItem|ITEMTYPE=Automatic-NonVault|UNIQUEID=e-radionica\0603R|DESIGNITEMID=0603R|ITEMSOURCE=e-radionica|STATUS=Unknown|DESCRIPTION=|USERCOMMENTS=10k|NOTE=|LINENUMBER=|SELECTEDPARAMETERSHASH=,10k|COMPONENTPARAMETERS=Comment=10k,"Component Kind=Standard",Description=,"Footprint=e-radionica.com footprinti:0603R","Ibis Model=","Library Name=e-radionica.com schematics","Library Reference=0603R",PCB3D=,"Pin Info=","Signal Integrity=",Simulation=,Value=10k|CUSTOMPARAMETERS=
+|RECORD=PartChoiceGroups|GROUPBYFIELDCOUNT=0

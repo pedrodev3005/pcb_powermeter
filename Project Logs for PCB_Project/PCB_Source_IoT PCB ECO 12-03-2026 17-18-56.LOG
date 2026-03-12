@@ -1,0 +1,6 @@
+Added Component: Designator=U4(WEMOS_18650_BATTERY_SHIELD_V3)
+Added Pin To Net: NetName=GND Pin=U4-2
+Added Pin To Net: NetName=NetU1_39 Pin=U1-39
+Added Pin To Net: NetName=NetU1_39 Pin=U4-1
+Added Net: Name=NetU1_39
+Added Member To Class: ClassName=Sheet3_Circuito Member=Component U4 WEMOS_1850

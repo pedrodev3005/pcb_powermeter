@@ -1,0 +1,10 @@
+Board Information Report
+Filename     : C:\Users\Public\Documents\Altium\PCB_Project\Layout\PCB_Source_IoT.PcbDoc
+Date         : 01/03/2026
+Time         : 16:15:08
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 70.8914mmx101.6mm
+    Components on board, 3
+count : 2
